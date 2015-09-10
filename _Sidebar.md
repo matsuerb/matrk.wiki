@@ -18,4 +18,4 @@
 
 * #1: [議題](https://github.com/matsuerb/matrk/wiki/07_00_キックオフミーティング), [議事録](https://github.com/matsuerb/matrk/wiki/07_00_キックオフミーティング（議事録）)
 * #2: [議題](https://github.com/matsuerb/matrk/wiki/07_06 第二回ミーティング), [議事録](https://github.com/matsuerb/matrk/wiki/07_06 第二回ミーティング（議事録）)
-* #3: [議題](https://github.com/matsuerb/matrk/wiki/07_09 第三回ミーティング)
+* #3: [議題](https://github.com/matsuerb/matrk/wiki/07_09-%E7%AC%AC%E4%B8%89%E5%9B%9E%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
