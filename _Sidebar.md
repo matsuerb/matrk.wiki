@@ -3,6 +3,18 @@
 * [松江Ruby会議05](https://github.com/matsuerb/matrk05/wiki/Home)
 * [松江Ruby会議06](https://github.com/matsuerb/matrk06/wiki/Home)
 * [松江Ruby会議07](https://github.com/matsuerb/matrk/wiki/07_Home)
+* [松江Ruby会議08](https://github.com/matsuerb/matrk/wiki/08_Home)
+
+### 松江Ruby会議08
+
+* [[08_01_概要]]
+* [[08_02_スタッフ]]
+* [[08_03_企画について]]
+* [[08_04_役割]]
+
+#### ミーティング
+
+* #1: [議題](https://github.com/matsuerb/matrk/wiki/08_00_キックオフミーティング), 議事録
 
 ### 松江Ruby会議07
 
