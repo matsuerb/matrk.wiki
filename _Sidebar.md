@@ -4,7 +4,7 @@
 * [松江Ruby会議06](https://github.com/matsuerb/matrk06/wiki/Home)
 * [松江Ruby会議07](https://github.com/matsuerb/matrk/wiki/07_Home)
 * [松江Ruby会議08](https://github.com/matsuerb/matrk/wiki/08_Home)
-* [松江Ruby会議08](https://github.com/matsuerb/matrk/wiki/09_Home)
+* [松江Ruby会議09](https://github.com/matsuerb/matrk/wiki/09_Home)
 
 ### 松江Ruby会議09
 
