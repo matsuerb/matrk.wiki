@@ -6,4 +6,4 @@
 
 ### ミーティング
 
-* #1: [議題](https://github.com/matsuerb/matrk/wiki/09_00_01_第一回ミーティング), [議事録]()
+* #1: [議題](https://github.com/matsuerb/matrk/wiki/09_00_01_第一回ミーティング), [議事録](https://github.com/matsuerb/matrk/wiki/09_00_01_第一回ミーティング（議事録）)
