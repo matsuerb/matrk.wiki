@@ -20,6 +20,7 @@
 #### ミーティング
 
 * #1: [議題](https://github.com/matsuerb/matrk/wiki/10_00_01_第一回ミーティング), [議事録]
+* #2: [議題](https://github.com/matsuerb/matrk/wiki/10_00_02_第二回ミーティング)
 
 ### 松江Ruby会議09
 
