@@ -12,4 +12,4 @@
 ### ミーティング
 
 * #1: [議題](https://github.com/matsuerb/matrk/wiki/10_00_01_第一回ミーティング)
-* #2: [議題](https://github.com/matsuerb/matrk/wiki/10_00_02_第二回ミーティング)
+* #2: [議題](https://github.com/matsuerb/matrk/wiki/10_00_02_第二回ミーティング), [議事録]（https://github.com/matsuerb/matrk/wiki/10_00_02_%E7%AC%AC%E4%BA%8C%E5%9B%9E%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0_%E8%AD%B0%E4%BA%8B%E9%8C%B2）
